@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <div class="d-flex">
+        <div class="sidebar bg-dark text-white">
+            <h4 class="p-3">Admin Panel</h4>
+            <ul class="nav flex-column sticky">
+                <li class="nav-item"><a class="nav-link text-white" href="#dashboard">Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#users">Users</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#orders">Orders</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#settings">Settings</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#logout">Logout</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!--justify-content-between: pushes its children to opposite ends (left and right) 
+                align-items-center: vertically centers them-->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h5>Welcome back, Admin</h5>
+
+                <!--Right side-->
+                <div>
+                    <!--rounded-circle: makes any square image perfectly round-->
+                    <img src="profil.jpeg" class="rounded-circle mb-3" width="40" height="40">
+                    <span>Noel Brice</span>
+                </div>
+            </div>
+            <div id="dashboard" class="mt-5">
+                <h2>Dashboard Overview</h2>
+                <div class="row mb-4">
+
+                    <div class="col-md-3">
+                        <div class="card text-center p-3 border-primary">
+                            <h6 class="text-muted">Total Users</h6>
+                            <h3>1,203</h3>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="card text-center p-3 border-success border-warning">
+                            <h6 class="text-muted">Total Orders</h6>
+                            <h3>856</h3>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="card text-center p-3 border-danger">
+                            <h6>Revenue</h6>
+                            <h3>$12,430</h3>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="card text-center p-3">
+                            <h6>Pending Tasks</h6>
+                            <h3>23</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="users">
+                <h2>Users</h2>
+                <p>Manage all registered users here. View profiles, edit roles, or remove accounts.</p>
+            </div>
+            <div id="orders" class="mt-5">
+                <h2>Orders</h2>
+                <p>Track and manage customer orders, update statuses, and view order details.</p>
+            </div>
+            <div id="settings" class="mt-5">
+                <h2>Settings</h2>
+                <p>Update your account preferences, notification settings, and admin permissions.</p>
+            </div>
+            <h4>Recent Orders</h4>
+            <!--table-striped — alternates row background colors for readability
+                    table-hover — highlights a row when you hover over it
+                    table-bordered — adds borders to all cells-->
+            <table class="table table-striped table-hover table-bordered">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Customer</th>
+                        <th>Product</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>John Smith</td>
+                        <td>Nike Pro</td>
+                        <td>$129.99</td>
+                        <td class="badge bg-success">Delivered</td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>Jane Doe</td>
+                        <td>Adidas Ultraboost</td>
+                        <td>$159.99</td>
+                        <td class="badge bg-warning">Pending</td>
+                    </tr>
+                    <tr>
+                        <td>003</td>
+                        <td>Nathalie Van</td>
+                        <td>Nike Air Max</td>
+                        <td>$149.99</td>
+                        <td class="badge bg-danger">Cancelled</td>
+                    </tr>
+                    <tr>
+                        <td>004</td>
+                        <td>Brice Noel</td>
+                        <td>Nike Air Force White</td>
+                        <td>$119.99</td>
+                        <td class="badge bg-success">Delivered</td>
+                    </tr>
+                    <tr>
+                        <td>005</td>
+                        <td>Michael</td>
+                        <td>New Balance</td>
+                        <td>$499.99</td>
+                        <td class="badge bg-warning">Pending</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
